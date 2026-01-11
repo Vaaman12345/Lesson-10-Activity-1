@@ -1,0 +1,51 @@
+body {
+    font-family:Arial, Helvetica, sans-serif;
+    background-color:rgb(61, 234, 127);
+    color:darkslateblue;
+}
+h1 {
+    color:aqua;
+}
+    /* Attribute Selector */
+a{
+    color:forestgreen;
+    text-decoration:none;
+}
+a:hover {
+    color:darkorchid;
+}
+/* Child Selector */
+ul > li {
+    font-weight:bold;
+}
+/* Sibling Selector */
+h1 + p {
+    background-color:rgb(255, 91, 91);
+    padding:10px;
+    border-radius:5px;
+}
+/* :hover Psuedo-class Slector */
+ul li:hover {
+    color:crimson;
+}
+/* :nth-child (n) Psuedo-Class Selector */
+ul li:nth-child(3) {
+    background-color:lightseagreen;
+}
+/* :not(selector) Psuedo-class Selctor */
+p:not(:first-of-type) {
+    text-decoration:underline;
+}
+/* ::before Psuedo-element Selector */
+ul li::before {
+    content:"🚀";
+}
+/* ::after Psuedo-element Selector */
+a::after {
+    content:"🐉";
+}
+/* ::first-letter Psuedo-element Selector */
+p::first-letter {
+    font-size:200%;
+    color:paleturquoise;
+}
